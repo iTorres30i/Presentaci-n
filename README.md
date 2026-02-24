@@ -9,7 +9,7 @@
 
 ## 🚀 Sobre mí
 
-Soy una persona activa, curiosa y con buena energía para todo lo que hago.  
+Soy una persona activa que aprende git, curiosa y con buena energía para todo lo que hago.  
 Me gusta disfrutar cualquier momento en el que este.
 
 - 🏐 Amante del **voleibol**
